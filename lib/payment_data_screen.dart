@@ -76,16 +76,6 @@ class _PaymentDataScreenState extends State<PaymentDataScreen> {
     super.dispose();
   }
 
-  String _formatCardNumber(String value) {
-    value = value.replaceAll(' ', '');
-    StringBuffer buffer = StringBuffer();
-    for (int i = 0; i < value.length; i++) {
-      if (i > 0 && i % 4 == 0) buffer.write(' ');
-      buffer.write(value[i]);
-    }
-    return buffer.toString();
-  }
-
   void _proceed() {
     Navigator.push(
       context,
@@ -165,7 +155,7 @@ class _PaymentDataScreenState extends State<PaymentDataScreen> {
                 borderRadius: BorderRadius.circular(10),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withOpacity(0.06),
+                    color: Colors.black.withValues(alpha: 0.06),
                     blurRadius: 8,
                     offset: const Offset(0, 2),
                   ),
@@ -254,7 +244,7 @@ class _PaymentDataScreenState extends State<PaymentDataScreen> {
                     borderRadius: BorderRadius.circular(12),
                     boxShadow: [
                       BoxShadow(
-                        color: Colors.black.withOpacity(0.05),
+                        color: Colors.black.withValues(alpha: 0.05),
                         blurRadius: 8,
                         offset: const Offset(0, 2),
                       ),
@@ -279,7 +269,7 @@ class _PaymentDataScreenState extends State<PaymentDataScreen> {
                           width: 18,
                           height: 18,
                           decoration: BoxDecoration(
-                            color: Colors.white.withOpacity(0.25),
+                            color: Colors.white.withValues(alpha: 0.25),
                             shape: BoxShape.circle,
                           ),
                           child: const Icon(
@@ -363,7 +353,7 @@ class _PaymentDataScreenState extends State<PaymentDataScreen> {
         borderRadius: BorderRadius.circular(12),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.05),
+            color: Colors.black.withValues(alpha: 0.05),
             blurRadius: 8,
             offset: const Offset(0, 2),
           ),
@@ -438,7 +428,7 @@ class _PaymentDataScreenState extends State<PaymentDataScreen> {
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
                   color: isSelected
-                      ? const Color(0xFF4D6EF5).withOpacity(0.1)
+                      ? const Color(0xFF4D6EF5).withValues(alpha: 0.1)
                       : Colors.white,
                   borderRadius: BorderRadius.circular(12),
                   border: Border.all(
@@ -449,7 +439,7 @@ class _PaymentDataScreenState extends State<PaymentDataScreen> {
                   ),
                   boxShadow: [
                     BoxShadow(
-                      color: Colors.black.withOpacity(0.05),
+                      color: Colors.black.withValues(alpha: 0.05),
                       blurRadius: 8,
                       offset: const Offset(0, 2),
                     ),
@@ -547,7 +537,7 @@ class _PaymentDataScreenState extends State<PaymentDataScreen> {
             borderRadius: BorderRadius.circular(12),
             boxShadow: [
               BoxShadow(
-                color: Colors.black.withOpacity(0.05),
+                color: Colors.black.withValues(alpha: 0.05),
                 blurRadius: 8,
                 offset: const Offset(0, 2),
               ),
@@ -596,7 +586,7 @@ class _PaymentDataScreenState extends State<PaymentDataScreen> {
         Switch(
           value: _saveCard,
           onChanged: (v) => setState(() => _saveCard = v),
-          activeColor: Colors.white,
+          activeThumbColor: Colors.white,
           activeTrackColor: const Color(0xFF4D6EF5),
           inactiveThumbColor: Colors.white,
           inactiveTrackColor: const Color(0xFFE0E4F0),
@@ -691,7 +681,7 @@ class _MastercardIcon extends StatelessWidget {
               width: 24,
               height: 24,
               decoration: BoxDecoration(
-                color: const Color(0xFFF79E1B).withOpacity(0.9),
+                color: const Color(0xFFF79E1B).withValues(alpha: 0.9),
                 shape: BoxShape.circle,
               ),
             ),

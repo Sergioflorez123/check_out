@@ -117,8 +117,8 @@ class _ProductsScreenState extends State<ProductsScreen> {
                         color: Colors.white,
                         borderRadius: BorderRadius.circular(12),
                         boxShadow: [
-                          BoxShadow(
-                            color: Colors.black.withOpacity(0.06),
+                      BoxShadow(
+                        color: Colors.black.withValues(alpha: 0.06),
                             blurRadius: 8,
                             offset: const Offset(0, 2),
                           ),
@@ -203,7 +203,7 @@ class _ProductsScreenState extends State<ProductsScreen> {
           borderRadius: BorderRadius.circular(16),
           boxShadow: [
             BoxShadow(
-              color: Colors.black.withOpacity(0.05),
+              color: Colors.black.withValues(alpha: 0.05),
               blurRadius: 10,
               offset: const Offset(0, 4),
             ),
@@ -217,7 +217,7 @@ class _ProductsScreenState extends State<ProductsScreen> {
               child: Container(
                 width: double.infinity,
                 decoration: BoxDecoration(
-                  color: _getCategoryColor(product.category).withOpacity(0.1),
+                  color: _getCategoryColor(product.category).withValues(alpha: 0.1),
                   borderRadius: const BorderRadius.vertical(
                     top: Radius.circular(16),
                   ),
@@ -244,7 +244,7 @@ class _ProductsScreenState extends State<ProductsScreen> {
                       decoration: BoxDecoration(
                         color: _getCategoryColor(
                           product.category,
-                        ).withOpacity(0.1),
+                        ).withValues(alpha: 0.1),
                         borderRadius: BorderRadius.circular(6),
                       ),
                       child: Text(

@@ -29,7 +29,7 @@ class PaymentReviewScreen extends StatefulWidget {
 class _PaymentReviewScreenState extends State<PaymentReviewScreen> {
   final _promoController = TextEditingController(text: 'PROMO20-08');
   bool _isProcessing = false;
-  double _discount = 50.0;
+  final double _discount = 50.0;
 
   double get _finalPrice => widget.totalPrice - _discount;
 
@@ -186,7 +186,7 @@ class _PaymentReviewScreenState extends State<PaymentReviewScreen> {
                 borderRadius: BorderRadius.circular(10),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withOpacity(0.06),
+                    color: Colors.black.withValues(alpha: 0.06),
                     blurRadius: 8,
                     offset: const Offset(0, 2),
                   ),
@@ -225,7 +225,7 @@ class _PaymentReviewScreenState extends State<PaymentReviewScreen> {
         ),
         boxShadow: [
           BoxShadow(
-            color: const Color(0xFF4D6EF5).withOpacity(0.35),
+            color: const Color(0xFF4D6EF5).withValues(alpha: 0.35),
             blurRadius: 20,
             offset: const Offset(0, 8),
           ),
@@ -242,7 +242,7 @@ class _PaymentReviewScreenState extends State<PaymentReviewScreen> {
               style: TextStyle(
                 fontSize: 160,
                 fontWeight: FontWeight.w900,
-                color: Colors.white.withOpacity(0.07),
+                color: Colors.white.withValues(alpha: 0.07),
                 height: 1,
               ),
             ),
@@ -293,7 +293,7 @@ class _PaymentReviewScreenState extends State<PaymentReviewScreen> {
                 Text(
                   '* Promo code valid for orders over \$150.',
                   style: TextStyle(
-                    color: Colors.white.withOpacity(0.7),
+                    color: Colors.white.withValues(alpha: 0.7),
                     fontSize: 11,
                   ),
                 ),
@@ -389,7 +389,7 @@ class _PaymentReviewScreenState extends State<PaymentReviewScreen> {
             borderRadius: BorderRadius.circular(12),
             boxShadow: [
               BoxShadow(
-                color: Colors.black.withOpacity(0.04),
+                color: Colors.black.withValues(alpha: 0.04),
                 blurRadius: 8,
                 offset: const Offset(0, 2),
               ),
@@ -426,7 +426,7 @@ class _PaymentReviewScreenState extends State<PaymentReviewScreen> {
         borderRadius: BorderRadius.circular(14),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.04),
+            color: Colors.black.withValues(alpha: 0.04),
             blurRadius: 8,
             offset: const Offset(0, 2),
           ),
@@ -486,7 +486,7 @@ class _PaymentReviewScreenState extends State<PaymentReviewScreen> {
           foregroundColor: Colors.white,
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
           elevation: 0,
-          disabledBackgroundColor: const Color(0xFF4D6EF5).withOpacity(0.7),
+          disabledBackgroundColor: const Color(0xFF4D6EF5).withValues(alpha: 0.7),
         ),
         child: _isProcessing
             ? const SizedBox(
@@ -531,7 +531,7 @@ class _MastercardIconSmall extends StatelessWidget {
               width: 24,
               height: 24,
               decoration: BoxDecoration(
-                color: const Color(0xFFF79E1B).withOpacity(0.9),
+                color: const Color(0xFFF79E1B).withValues(alpha: 0.9),
                 shape: BoxShape.circle,
               ),
             ),
